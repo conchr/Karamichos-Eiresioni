@@ -1,0 +1,8 @@
+# VS Code local history
+.history/
+
+# Temporary / backup files from the slides exporter
+*.tmp
+*.mslides
+*.mslides.*
+show.bak.json
